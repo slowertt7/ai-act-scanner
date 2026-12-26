@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<!-- Active WinGup config for AI-Act-Scanner. Replace InfoUrl before release. -->
+<GUPInput>
+  <Version>0.1.0</Version>
+  <Param></Param>
+  <InfoUrl>https://YOURDOMAIN.example/update/getDownloadUrl.php</InfoUrl>
+  <SoftwareName>AI-Act-Scanner</SoftwareName>
+  <SoftwareIcon>updater.ico</SoftwareIcon>
+  <ClassName2Close></ClassName2Close>
+  <MessageBoxTitle isModal="no">AI Act Scanner update</MessageBoxTitle>
+  <SilentMode>yes</SilentMode>
+</GUPInput>

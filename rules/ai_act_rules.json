@@ -1,0 +1,13 @@
+{
+  "version": "2026.12",
+  "rules": [
+    {"id":"AIA-ART5-SOCIAL","article":"Art. 5(1)(c)","severity":"critical","title":"Social scoring","pattern":"(social[_\\s-]?scor|citizen[_\\s-]?scor|social[_\\s-]?credit|trustworthiness[_\\s-]?score)","remediation":"Art. 5 prohibits social scoring."},
+    {"id":"AIA-ART5-BIOM","article":"Art. 5(1)(d)-(h)","severity":"critical","title":"Real-time biometric surveillance","pattern":"(real[_\\s-]?time[_\\s-]?biometric|live[_\\s-]?face[_\\s-]?surveil|emotion[_\\s-]?recognition[_\\s-]?(work|school)|subliminal)","remediation":"Check Art. 5 prohibitions."},
+    {"id":"AIA-ANNEX3-HR","article":"Annex III(4)","severity":"high","title":"HR / recruitment scoring","pattern":"(resume[_\\s-]?screen|cv[_\\s-]?rank|candidate[_\\s-]?score|hiring[_\\s-]?model|applicant[_\\s-]?evaluat)","remediation":"High-risk: Annex IV docs, human oversight, logging, bias tests."},
+    {"id":"AIA-ANNEX3-CREDIT","article":"Annex III(5)","severity":"high","title":"Credit / essential services","pattern":"(credit[_\\s-]?scor|loan[_\\s-]?decision|insurance[_\\s-]?risk|mortgage[_\\s-]?model)","remediation":"High-risk: explanation, human review, data governance."},
+    {"id":"AIA-ANNEX3-EDU","article":"Annex III(3)","severity":"high","title":"Education / exam grading","pattern":"(exam[_\\s-]?grad|student[_\\s-]?assess|proctor[_\\s-]?ai|admission[_\\s-]?model)","remediation":"High-risk: human oversight, transparency, appeals."},
+    {"id":"AIA-ART50-CHATBOT","article":"Art. 50(1)","severity":"medium","title":"AI chatbot — verify disclosure","pattern":"(chatbot|virtual[_\\s-]?assistant|chat[_\\s-]?assistant|openai|anthropic|ollama|llama|gpt-|claude)","remediation":"Inform users they interact with AI; mark synthetic content."},
+    {"id":"AIA-ART14-AUTO","article":"Art. 14","severity":"medium","title":"Automated decision without human oversight","pattern":"(auto[_\\s-]?approve|autonomous[_\\s-]?decision|no[_\\s-]?human[_\\s-]?review|auto[_\\s-]?reject)","remediation":"Add human-in-the-loop."},
+    {"id":"GDPR-SECRET","article":"GDPR Art. 5/32","severity":"high","title":"Possible API key in source","pattern":"(sk-[A-Za-z0-9_-]{20,}|api[_-]?key\\s*[:=]\\s*['\"][^'\"]{12,}['\"]|Bearer\\s+[A-Za-z0-9._-]{20,})","remediation":"Remove secret; rotate key."}
+  ]
+}
